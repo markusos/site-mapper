@@ -11,7 +11,7 @@
 <!-- https://www.ostberg.dev/ -->
 <g id="node1" class="node">
 <title>https://www.ostberg.dev/</title>
-<g id="a_node1"><a xlink:href="https://www.ostberg.dev/" xlink:title="/">
+<g id="a_node1"><a xlink:href="https://www.ostberg.dev/" xlink:title="Markus Östberg (/)">
 <path fill="#1976ad" stroke="#5f94c0" d="M119.67,-243C119.67,-243 7.33,-243 7.33,-243 3.67,-243 0,-239.33 0,-235.67 0,-235.67 0,-228.33 0,-228.33 0,-224.67 3.67,-221 7.33,-221 7.33,-221 119.67,-221 119.67,-221 123.33,-221 127,-224.67 127,-228.33 127,-228.33 127,-235.67 127,-235.67 127,-239.33 123.33,-243 119.67,-243"/>
 <text text-anchor="start" x="9" y="-228.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Markus Östberg</text>
 </a>
@@ -20,7 +20,7 @@
 <!-- https://www.ostberg.dev/search/ -->
 <g id="node2" class="node">
 <title>https://www.ostberg.dev/search/</title>
-<g id="a_node2"><a xlink:href="https://www.ostberg.dev/search/" xlink:title="/search/">
+<g id="a_node2"><a xlink:href="https://www.ostberg.dev/search/" xlink:title="Search (/search/)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M247.17,-620C247.17,-620 195.83,-620 195.83,-620 192.17,-620 188.5,-616.33 188.5,-612.67 188.5,-612.67 188.5,-605.33 188.5,-605.33 188.5,-601.67 192.17,-598 195.83,-598 195.83,-598 247.17,-598 247.17,-598 250.83,-598 254.5,-601.67 254.5,-605.33 254.5,-605.33 254.5,-612.67 254.5,-612.67 254.5,-616.33 250.83,-620 247.17,-620"/>
 <text text-anchor="start" x="197.5" y="-605.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Search</text>
 </a>
@@ -35,7 +35,7 @@
 <!-- https://www.ostberg.dev/about/ -->
 <g id="node3" class="node">
 <title>https://www.ostberg.dev/about/</title>
-<g id="a_node3"><a xlink:href="https://www.ostberg.dev/about/" xlink:title="/about/">
+<g id="a_node3"><a xlink:href="https://www.ostberg.dev/about/" xlink:title="About (/about/)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M244.17,-594C244.17,-594 198.83,-594 198.83,-594 195.17,-594 191.5,-590.33 191.5,-586.67 191.5,-586.67 191.5,-579.33 191.5,-579.33 191.5,-575.67 195.17,-572 198.83,-572 198.83,-572 244.17,-572 244.17,-572 247.83,-572 251.5,-575.67 251.5,-579.33 251.5,-579.33 251.5,-586.67 251.5,-586.67 251.5,-590.33 247.83,-594 244.17,-594"/>
 <text text-anchor="start" x="200.5" y="-579.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">About</text>
 </a>
@@ -50,7 +50,7 @@
 <!-- https://www.ostberg.dev/projects/ -->
 <g id="node4" class="node">
 <title>https://www.ostberg.dev/projects/</title>
-<g id="a_node4"><a xlink:href="https://www.ostberg.dev/projects/" xlink:title="/projects/">
+<g id="a_node4"><a xlink:href="https://www.ostberg.dev/projects/" xlink:title="Projects (/projects/)">
 <path fill="#1976ad" stroke="#5f94c0" d="M250.67,-568C250.67,-568 192.33,-568 192.33,-568 188.67,-568 185,-564.33 185,-560.67 185,-560.67 185,-553.33 185,-553.33 185,-549.67 188.67,-546 192.33,-546 192.33,-546 250.67,-546 250.67,-546 254.33,-546 258,-549.67 258,-553.33 258,-553.33 258,-560.67 258,-560.67 258,-564.33 254.33,-568 250.67,-568"/>
 <text text-anchor="start" x="194" y="-553.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Projects</text>
 </a>
@@ -65,7 +65,7 @@
 <!-- https://www.ostberg.dev/work/ -->
 <g id="node5" class="node">
 <title>https://www.ostberg.dev/work/</title>
-<g id="a_node5"><a xlink:href="https://www.ostberg.dev/work/" xlink:title="/work/">
+<g id="a_node5"><a xlink:href="https://www.ostberg.dev/work/" xlink:title="Work (/work/)">
 <path fill="#1976ad" stroke="#5f94c0" d="M244.17,-243C244.17,-243 198.83,-243 198.83,-243 195.17,-243 191.5,-239.33 191.5,-235.67 191.5,-235.67 191.5,-228.33 191.5,-228.33 191.5,-224.67 195.17,-221 198.83,-221 198.83,-221 244.17,-221 244.17,-221 247.83,-221 251.5,-224.67 251.5,-228.33 251.5,-228.33 251.5,-235.67 251.5,-235.67 251.5,-239.33 247.83,-243 244.17,-243"/>
 <text text-anchor="start" x="200.5" y="-228.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Work</text>
 </a>
@@ -80,7 +80,7 @@
 <!-- https://www.ostberg.dev/travel/ -->
 <g id="node6" class="node">
 <title>https://www.ostberg.dev/travel/</title>
-<g id="a_node6"><a xlink:href="https://www.ostberg.dev/travel/" xlink:title="/travel/">
+<g id="a_node6"><a xlink:href="https://www.ostberg.dev/travel/" xlink:title="Travel (/travel/)">
 <path fill="#1976ad" stroke="#5f94c0" d="M244.17,-113C244.17,-113 198.83,-113 198.83,-113 195.17,-113 191.5,-109.33 191.5,-105.67 191.5,-105.67 191.5,-98.33 191.5,-98.33 191.5,-94.67 195.17,-91 198.83,-91 198.83,-91 244.17,-91 244.17,-91 247.83,-91 251.5,-94.67 251.5,-98.33 251.5,-98.33 251.5,-105.67 251.5,-105.67 251.5,-109.33 247.83,-113 244.17,-113"/>
 <text text-anchor="start" x="200.5" y="-98.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Travel</text>
 </a>
@@ -95,7 +95,7 @@
 <!-- https://www.ostberg.dev/photos/ -->
 <g id="node7" class="node">
 <title>https://www.ostberg.dev/photos/</title>
-<g id="a_node7"><a xlink:href="https://www.ostberg.dev/photos/" xlink:title="/photos/">
+<g id="a_node7"><a xlink:href="https://www.ostberg.dev/photos/" xlink:title="Photos (/photos/)">
 <path fill="#1976ad" stroke="#5f94c0" d="M246.67,-61C246.67,-61 196.33,-61 196.33,-61 192.67,-61 189,-57.33 189,-53.67 189,-53.67 189,-46.33 189,-46.33 189,-42.67 192.67,-39 196.33,-39 196.33,-39 246.67,-39 246.67,-39 250.33,-39 254,-42.67 254,-46.33 254,-46.33 254,-53.67 254,-53.67 254,-57.33 250.33,-61 246.67,-61"/>
 <text text-anchor="start" x="198" y="-46.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Photos</text>
 </a>
@@ -110,7 +110,7 @@
 <!-- https://www.ostberg.dev/tags/ -->
 <g id="node8" class="node">
 <title>https://www.ostberg.dev/tags/</title>
-<g id="a_node8"><a xlink:href="https://www.ostberg.dev/tags/" xlink:title="/tags/">
+<g id="a_node8"><a xlink:href="https://www.ostberg.dev/tags/" xlink:title="Tags (/tags/)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M244.17,-35C244.17,-35 198.83,-35 198.83,-35 195.17,-35 191.5,-31.33 191.5,-27.67 191.5,-27.67 191.5,-20.33 191.5,-20.33 191.5,-16.67 195.17,-13 198.83,-13 198.83,-13 244.17,-13 244.17,-13 247.83,-13 251.5,-16.67 251.5,-20.33 251.5,-20.33 251.5,-27.67 251.5,-27.67 251.5,-31.33 247.83,-35 244.17,-35"/>
 <text text-anchor="start" x="200.5" y="-20.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Tags</text>
 </a>
@@ -125,7 +125,7 @@
 <!-- https://www.ostberg.dev/projects/2026/12/29/adding&#45;stemming&#45;to&#45;github&#45;pages&#45;search.html -->
 <g id="node9" class="node">
 <title>https://www.ostberg.dev/projects/2026/12/29/adding&#45;stemming&#45;to&#45;github&#45;pages&#45;search.html</title>
-<g id="a_node9"><a xlink:href="https://www.ostberg.dev/projects/2026/12/29/adding-stemming-to-github-pages-search.html" xlink:title="/projects/2026/12/29/adding&#45;stemming&#45;to&#45;github&#45;pages&#45;search.html">
+<g id="a_node9"><a xlink:href="https://www.ostberg.dev/projects/2026/12/29/adding-stemming-to-github-pages-search.html" xlink:title="Adding Stemming to GitHub Pages Search (/projects/2026/12/29/adding&#45;stemming&#45;to&#45;github&#45;pages&#45;search.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-854C754.67,-854 323.33,-854 323.33,-854 319.67,-854 316,-850.33 316,-846.67 316,-846.67 316,-839.33 316,-839.33 316,-835.67 319.67,-832 323.33,-832 323.33,-832 754.67,-832 754.67,-832 758.33,-832 762,-835.67 762,-839.33 762,-839.33 762,-846.67 762,-846.67 762,-850.33 758.33,-854 754.67,-854"/>
 <text text-anchor="start" x="325" y="-839.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Adding Stemming to GitHub Pages Search</text>
 </a>
@@ -140,7 +140,7 @@
 <!-- https://www.ostberg.dev/projects/2026/12/27/safari&#45;adaptive&#45;dark&#45;mode.html -->
 <g id="node10" class="node">
 <title>https://www.ostberg.dev/projects/2026/12/27/safari&#45;adaptive&#45;dark&#45;mode.html</title>
-<g id="a_node10"><a xlink:href="https://www.ostberg.dev/projects/2026/12/27/safari-adaptive-dark-mode.html" xlink:title="/projects/2026/12/27/safari&#45;adaptive&#45;dark&#45;mode.html">
+<g id="a_node10"><a xlink:href="https://www.ostberg.dev/projects/2026/12/27/safari-adaptive-dark-mode.html" xlink:title="Safari Turned My Light Theme Dark (/projects/2026/12/27/safari&#45;adaptive&#45;dark&#45;mode.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-828C754.67,-828 323.33,-828 323.33,-828 319.67,-828 316,-824.33 316,-820.67 316,-820.67 316,-813.33 316,-813.33 316,-809.67 319.67,-806 323.33,-806 323.33,-806 754.67,-806 754.67,-806 758.33,-806 762,-809.67 762,-813.33 762,-813.33 762,-820.67 762,-820.67 762,-824.33 758.33,-828 754.67,-828"/>
 <text text-anchor="start" x="325" y="-813.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Safari Turned My Light Theme Dark</text>
 </a>
@@ -155,7 +155,7 @@
 <!-- https://www.ostberg.dev/projects/2026/04/07/related&#45;posts&#45;with&#45;tfidf.html -->
 <g id="node12" class="node">
 <title>https://www.ostberg.dev/projects/2026/04/07/related&#45;posts&#45;with&#45;tfidf.html</title>
-<g id="a_node12"><a xlink:href="https://www.ostberg.dev/projects/2026/04/07/related-posts-with-tfidf.html" xlink:title="/projects/2026/04/07/related&#45;posts&#45;with&#45;tfidf.html">
+<g id="a_node12"><a xlink:href="https://www.ostberg.dev/projects/2026/04/07/related-posts-with-tfidf.html" xlink:title="Content Recommendation on GitHub Pages with TF&#45;IDF (/projects/2026/04/07/related&#45;posts&#45;with&#45;tfidf.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-802C754.67,-802 323.33,-802 323.33,-802 319.67,-802 316,-798.33 316,-794.67 316,-794.67 316,-787.33 316,-787.33 316,-783.67 319.67,-780 323.33,-780 323.33,-780 754.67,-780 754.67,-780 758.33,-780 762,-783.67 762,-787.33 762,-787.33 762,-794.67 762,-794.67 762,-798.33 758.33,-802 754.67,-802"/>
 <text text-anchor="start" x="325" y="-787.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Content Recommendation on GitHub Pages with TF&#45;IDF</text>
 </a>
@@ -170,7 +170,7 @@
 <!-- https://www.ostberg.dev/projects/2026/03/27/rebuilding&#45;the&#45;kublet&#45;with&#45;claude&#45;code.html -->
 <g id="node14" class="node">
 <title>https://www.ostberg.dev/projects/2026/03/27/rebuilding&#45;the&#45;kublet&#45;with&#45;claude&#45;code.html</title>
-<g id="a_node14"><a xlink:href="https://www.ostberg.dev/projects/2026/03/27/rebuilding-the-kublet-with-claude-code.html" xlink:title="/projects/2026/03/27/rebuilding&#45;the&#45;kublet&#45;with&#45;claude&#45;code.html">
+<g id="a_node14"><a xlink:href="https://www.ostberg.dev/projects/2026/03/27/rebuilding-the-kublet-with-claude-code.html" xlink:title="Rebuilding the Kublet with Claude Code (/projects/2026/03/27/rebuilding&#45;the&#45;kublet&#45;with&#45;claude&#45;code.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-776C754.67,-776 323.33,-776 323.33,-776 319.67,-776 316,-772.33 316,-768.67 316,-768.67 316,-761.33 316,-761.33 316,-757.67 319.67,-754 323.33,-754 323.33,-754 754.67,-754 754.67,-754 758.33,-754 762,-757.67 762,-761.33 762,-761.33 762,-768.67 762,-768.67 762,-772.33 758.33,-776 754.67,-776"/>
 <text text-anchor="start" x="325" y="-761.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Rebuilding the Kublet with Claude Code</text>
 </a>
@@ -185,7 +185,7 @@
 <!-- https://www.ostberg.dev/projects/2025/06/29/mcp&#45;server&#45;for&#45;data&#45;access.html -->
 <g id="node18" class="node">
 <title>https://www.ostberg.dev/projects/2025/06/29/mcp&#45;server&#45;for&#45;data&#45;access.html</title>
-<g id="a_node18"><a xlink:href="https://www.ostberg.dev/projects/2025/06/29/mcp-server-for-data-access.html" xlink:title="/projects/2025/06/29/mcp&#45;server&#45;for&#45;data&#45;access.html">
+<g id="a_node18"><a xlink:href="https://www.ostberg.dev/projects/2025/06/29/mcp-server-for-data-access.html" xlink:title="MCP Server for Data Access: The Future of Analytics? (/projects/2025/06/29/mcp&#45;server&#45;for&#45;data&#45;access.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-750C754.67,-750 323.33,-750 323.33,-750 319.67,-750 316,-746.33 316,-742.67 316,-742.67 316,-735.33 316,-735.33 316,-731.67 319.67,-728 323.33,-728 323.33,-728 754.67,-728 754.67,-728 758.33,-728 762,-731.67 762,-735.33 762,-735.33 762,-742.67 762,-742.67 762,-746.33 758.33,-750 754.67,-750"/>
 <text text-anchor="start" x="325" y="-735.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">MCP Server for Data Access: The Future of Analytics?</text>
 </a>
@@ -200,7 +200,7 @@
 <!-- https://www.ostberg.dev/projects/2025/06/14/decoding&#45;the&#45;citys&#45;pulse.html -->
 <g id="node21" class="node">
 <title>https://www.ostberg.dev/projects/2025/06/14/decoding&#45;the&#45;citys&#45;pulse.html</title>
-<g id="a_node21"><a xlink:href="https://www.ostberg.dev/projects/2025/06/14/decoding-the-citys-pulse.html" xlink:title="/projects/2025/06/14/decoding&#45;the&#45;citys&#45;pulse.html">
+<g id="a_node21"><a xlink:href="https://www.ostberg.dev/projects/2025/06/14/decoding-the-citys-pulse.html" xlink:title="Decoding the City&#39;s Pulse: Analyzing NYC 311 Data with LLMs (/projects/2025/06/14/decoding&#45;the&#45;citys&#45;pulse.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-724C754.67,-724 323.33,-724 323.33,-724 319.67,-724 316,-720.33 316,-716.67 316,-716.67 316,-709.33 316,-709.33 316,-705.67 319.67,-702 323.33,-702 323.33,-702 754.67,-702 754.67,-702 758.33,-702 762,-705.67 762,-709.33 762,-709.33 762,-716.67 762,-716.67 762,-720.33 758.33,-724 754.67,-724"/>
 <text text-anchor="start" x="325" y="-709.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Decoding the City&#39;s Pulse: Analyzing NYC 311 Data with LLMs</text>
 </a>
@@ -215,7 +215,7 @@
 <!-- https://www.ostberg.dev/projects/2025/05/24/five&#45;days&#45;with&#45;jules.html -->
 <g id="node22" class="node">
 <title>https://www.ostberg.dev/projects/2025/05/24/five&#45;days&#45;with&#45;jules.html</title>
-<g id="a_node22"><a xlink:href="https://www.ostberg.dev/projects/2025/05/24/five-days-with-jules.html" xlink:title="/projects/2025/05/24/five&#45;days&#45;with&#45;jules.html">
+<g id="a_node22"><a xlink:href="https://www.ostberg.dev/projects/2025/05/24/five-days-with-jules.html" xlink:title="5 days with Jules: Evaluating Google&#39;s AI coding assistant (/projects/2025/05/24/five&#45;days&#45;with&#45;jules.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-698C754.67,-698 323.33,-698 323.33,-698 319.67,-698 316,-694.33 316,-690.67 316,-690.67 316,-683.33 316,-683.33 316,-679.67 319.67,-676 323.33,-676 323.33,-676 754.67,-676 754.67,-676 758.33,-676 762,-679.67 762,-683.33 762,-683.33 762,-690.67 762,-690.67 762,-694.33 758.33,-698 754.67,-698"/>
 <text text-anchor="start" x="325" y="-683.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">5 days with Jules: Evaluating Google&#39;s AI coding assistant</text>
 </a>
@@ -230,7 +230,7 @@
 <!-- https://www.ostberg.dev/projects/2025/02/16/adding&#45;search&#45;to&#45;github&#45;pages.html -->
 <g id="node23" class="node">
 <title>https://www.ostberg.dev/projects/2025/02/16/adding&#45;search&#45;to&#45;github&#45;pages.html</title>
-<g id="a_node23"><a xlink:href="https://www.ostberg.dev/projects/2025/02/16/adding-search-to-github-pages.html" xlink:title="/projects/2025/02/16/adding&#45;search&#45;to&#45;github&#45;pages.html">
+<g id="a_node23"><a xlink:href="https://www.ostberg.dev/projects/2025/02/16/adding-search-to-github-pages.html" xlink:title="Adding Search to GitHub Pages Hosted Sites (/projects/2025/02/16/adding&#45;search&#45;to&#45;github&#45;pages.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-672C754.67,-672 323.33,-672 323.33,-672 319.67,-672 316,-668.33 316,-664.67 316,-664.67 316,-657.33 316,-657.33 316,-653.67 319.67,-650 323.33,-650 323.33,-650 754.67,-650 754.67,-650 758.33,-650 762,-653.67 762,-657.33 762,-657.33 762,-664.67 762,-664.67 762,-668.33 758.33,-672 754.67,-672"/>
 <text text-anchor="start" x="325" y="-657.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Adding Search to GitHub Pages Hosted Sites</text>
 </a>
@@ -245,7 +245,7 @@
 <!-- https://www.ostberg.dev/projects/2025/02/09/kublet&#45;a&#45;review.html -->
 <g id="node24" class="node">
 <title>https://www.ostberg.dev/projects/2025/02/09/kublet&#45;a&#45;review.html</title>
-<g id="a_node24"><a xlink:href="https://www.ostberg.dev/projects/2025/02/09/kublet-a-review.html" xlink:title="/projects/2025/02/09/kublet&#45;a&#45;review.html">
+<g id="a_node24"><a xlink:href="https://www.ostberg.dev/projects/2025/02/09/kublet-a-review.html" xlink:title="Kublet: A review of a failed Kickstarter promise (/projects/2025/02/09/kublet&#45;a&#45;review.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-646C754.67,-646 323.33,-646 323.33,-646 319.67,-646 316,-642.33 316,-638.67 316,-638.67 316,-631.33 316,-631.33 316,-627.67 319.67,-624 323.33,-624 323.33,-624 754.67,-624 754.67,-624 758.33,-624 762,-627.67 762,-631.33 762,-631.33 762,-638.67 762,-638.67 762,-642.33 758.33,-646 754.67,-646"/>
 <text text-anchor="start" x="325" y="-631.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Kublet: A review of a failed Kickstarter promise</text>
 </a>
@@ -260,7 +260,7 @@
 <!-- https://www.ostberg.dev/projects/2025/01/25/snowflake&#45;key&#45;pair&#45;authentication.html -->
 <g id="node25" class="node">
 <title>https://www.ostberg.dev/projects/2025/01/25/snowflake&#45;key&#45;pair&#45;authentication.html</title>
-<g id="a_node25"><a xlink:href="https://www.ostberg.dev/projects/2025/01/25/snowflake-key-pair-authentication.html" xlink:title="/projects/2025/01/25/snowflake&#45;key&#45;pair&#45;authentication.html">
+<g id="a_node25"><a xlink:href="https://www.ostberg.dev/projects/2025/01/25/snowflake-key-pair-authentication.html" xlink:title="Snowflake Key&#45;Pair Authentication migration (/projects/2025/01/25/snowflake&#45;key&#45;pair&#45;authentication.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-620C754.67,-620 323.33,-620 323.33,-620 319.67,-620 316,-616.33 316,-612.67 316,-612.67 316,-605.33 316,-605.33 316,-601.67 319.67,-598 323.33,-598 323.33,-598 754.67,-598 754.67,-598 758.33,-598 762,-601.67 762,-605.33 762,-605.33 762,-612.67 762,-612.67 762,-616.33 758.33,-620 754.67,-620"/>
 <text text-anchor="start" x="325" y="-605.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Snowflake Key&#45;Pair Authentication migration</text>
 </a>
@@ -275,7 +275,7 @@
 <!-- https://www.ostberg.dev/projects/2025/01/20/exploring&#45;ai&#45;coding&#45;tools.html -->
 <g id="node26" class="node">
 <title>https://www.ostberg.dev/projects/2025/01/20/exploring&#45;ai&#45;coding&#45;tools.html</title>
-<g id="a_node26"><a xlink:href="https://www.ostberg.dev/projects/2025/01/20/exploring-ai-coding-tools.html" xlink:title="/projects/2025/01/20/exploring&#45;ai&#45;coding&#45;tools.html">
+<g id="a_node26"><a xlink:href="https://www.ostberg.dev/projects/2025/01/20/exploring-ai-coding-tools.html" xlink:title="Exploring AI coding tools (/projects/2025/01/20/exploring&#45;ai&#45;coding&#45;tools.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-594C754.67,-594 323.33,-594 323.33,-594 319.67,-594 316,-590.33 316,-586.67 316,-586.67 316,-579.33 316,-579.33 316,-575.67 319.67,-572 323.33,-572 323.33,-572 754.67,-572 754.67,-572 758.33,-572 762,-575.67 762,-579.33 762,-579.33 762,-586.67 762,-586.67 762,-590.33 758.33,-594 754.67,-594"/>
 <text text-anchor="start" x="325" y="-579.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Exploring AI coding tools</text>
 </a>
@@ -290,7 +290,7 @@
 <!-- https://www.ostberg.dev/projects/2016/01/07/create&#45;a&#45;site&#45;map&#45;using&#45;casperjs&#45;and&#45;graphviz.html -->
 <g id="node27" class="node">
 <title>https://www.ostberg.dev/projects/2016/01/07/create&#45;a&#45;site&#45;map&#45;using&#45;casperjs&#45;and&#45;graphviz.html</title>
-<g id="a_node27"><a xlink:href="https://www.ostberg.dev/projects/2016/01/07/create-a-site-map-using-casperjs-and-graphviz.html" xlink:title="/projects/2016/01/07/create&#45;a&#45;site&#45;map&#45;using&#45;casperjs&#45;and&#45;graphviz.html">
+<g id="a_node27"><a xlink:href="https://www.ostberg.dev/projects/2016/01/07/create-a-site-map-using-casperjs-and-graphviz.html" xlink:title="Create a site map using CasperJS and Graphviz (/projects/2016/01/07/create&#45;a&#45;site&#45;map&#45;using&#45;casperjs&#45;and&#45;graphviz.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-568C754.67,-568 323.33,-568 323.33,-568 319.67,-568 316,-564.33 316,-560.67 316,-560.67 316,-553.33 316,-553.33 316,-549.67 319.67,-546 323.33,-546 323.33,-546 754.67,-546 754.67,-546 758.33,-546 762,-549.67 762,-553.33 762,-553.33 762,-560.67 762,-560.67 762,-564.33 758.33,-568 754.67,-568"/>
 <text text-anchor="start" x="325" y="-553.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Create a site map using CasperJS and Graphviz</text>
 </a>
@@ -305,7 +305,7 @@
 <!-- https://www.ostberg.dev/projects/2015/09/30/brew&#45;on&#45;el&#45;capitan.html -->
 <g id="node28" class="node">
 <title>https://www.ostberg.dev/projects/2015/09/30/brew&#45;on&#45;el&#45;capitan.html</title>
-<g id="a_node28"><a xlink:href="https://www.ostberg.dev/projects/2015/09/30/brew-on-el-capitan.html" xlink:title="/projects/2015/09/30/brew&#45;on&#45;el&#45;capitan.html">
+<g id="a_node28"><a xlink:href="https://www.ostberg.dev/projects/2015/09/30/brew-on-el-capitan.html" xlink:title="Brew after updating to El Capitan (/projects/2015/09/30/brew&#45;on&#45;el&#45;capitan.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-542C754.67,-542 323.33,-542 323.33,-542 319.67,-542 316,-538.33 316,-534.67 316,-534.67 316,-527.33 316,-527.33 316,-523.67 319.67,-520 323.33,-520 323.33,-520 754.67,-520 754.67,-520 758.33,-520 762,-523.67 762,-527.33 762,-527.33 762,-534.67 762,-534.67 762,-538.33 758.33,-542 754.67,-542"/>
 <text text-anchor="start" x="325" y="-527.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Brew after updating to El Capitan</text>
 </a>
@@ -320,7 +320,7 @@
 <!-- https://www.ostberg.dev/projects/2015/08/25/how&#45;to&#45;build&#45;a&#45;web&#45;scraper.html -->
 <g id="node29" class="node">
 <title>https://www.ostberg.dev/projects/2015/08/25/how&#45;to&#45;build&#45;a&#45;web&#45;scraper.html</title>
-<g id="a_node29"><a xlink:href="https://www.ostberg.dev/projects/2015/08/25/how-to-build-a-web-scraper.html" xlink:title="/projects/2015/08/25/how&#45;to&#45;build&#45;a&#45;web&#45;scraper.html">
+<g id="a_node29"><a xlink:href="https://www.ostberg.dev/projects/2015/08/25/how-to-build-a-web-scraper.html" xlink:title="How to build a Web scraper with DOM parsing in 10 minutes (/projects/2015/08/25/how&#45;to&#45;build&#45;a&#45;web&#45;scraper.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-516C754.67,-516 323.33,-516 323.33,-516 319.67,-516 316,-512.33 316,-508.67 316,-508.67 316,-501.33 316,-501.33 316,-497.67 319.67,-494 323.33,-494 323.33,-494 754.67,-494 754.67,-494 758.33,-494 762,-497.67 762,-501.33 762,-501.33 762,-508.67 762,-508.67 762,-512.33 758.33,-516 754.67,-516"/>
 <text text-anchor="start" x="325" y="-501.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">How to build a Web scraper with DOM parsing in 10 minutes</text>
 </a>
@@ -335,7 +335,7 @@
 <!-- https://www.ostberg.dev/projects/2015/07/21/dockerizing&#45;a&#45;php&#45;project.html -->
 <g id="node30" class="node">
 <title>https://www.ostberg.dev/projects/2015/07/21/dockerizing&#45;a&#45;php&#45;project.html</title>
-<g id="a_node30"><a xlink:href="https://www.ostberg.dev/projects/2015/07/21/dockerizing-a-php-project.html" xlink:title="/projects/2015/07/21/dockerizing&#45;a&#45;php&#45;project.html">
+<g id="a_node30"><a xlink:href="https://www.ostberg.dev/projects/2015/07/21/dockerizing-a-php-project.html" xlink:title="Dockerizing a PHP project &#45; A short introduction (/projects/2015/07/21/dockerizing&#45;a&#45;php&#45;project.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-490C754.67,-490 323.33,-490 323.33,-490 319.67,-490 316,-486.33 316,-482.67 316,-482.67 316,-475.33 316,-475.33 316,-471.67 319.67,-468 323.33,-468 323.33,-468 754.67,-468 754.67,-468 758.33,-468 762,-471.67 762,-475.33 762,-475.33 762,-482.67 762,-482.67 762,-486.33 758.33,-490 754.67,-490"/>
 <text text-anchor="start" x="325" y="-475.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Dockerizing a PHP project &#45; A short introduction</text>
 </a>
@@ -350,7 +350,7 @@
 <!-- https://www.ostberg.dev/projects/2015/04/10/automatically&#45;solve&#45;kuku&#45;kube&#45;with&#45;javascript.html -->
 <g id="node31" class="node">
 <title>https://www.ostberg.dev/projects/2015/04/10/automatically&#45;solve&#45;kuku&#45;kube&#45;with&#45;javascript.html</title>
-<g id="a_node31"><a xlink:href="https://www.ostberg.dev/projects/2015/04/10/automatically-solve-kuku-kube-with-javascript.html" xlink:title="/projects/2015/04/10/automatically&#45;solve&#45;kuku&#45;kube&#45;with&#45;javascript.html">
+<g id="a_node31"><a xlink:href="https://www.ostberg.dev/projects/2015/04/10/automatically-solve-kuku-kube-with-javascript.html" xlink:title="Automatically solve Kuku&#45;Kube with JavaScript (/projects/2015/04/10/automatically&#45;solve&#45;kuku&#45;kube&#45;with&#45;javascript.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-464C754.67,-464 323.33,-464 323.33,-464 319.67,-464 316,-460.33 316,-456.67 316,-456.67 316,-449.33 316,-449.33 316,-445.67 319.67,-442 323.33,-442 323.33,-442 754.67,-442 754.67,-442 758.33,-442 762,-445.67 762,-449.33 762,-449.33 762,-456.67 762,-456.67 762,-460.33 758.33,-464 754.67,-464"/>
 <text text-anchor="start" x="325" y="-449.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Automatically solve Kuku&#45;Kube with JavaScript</text>
 </a>
@@ -365,7 +365,7 @@
 <!-- https://www.ostberg.dev/projects/2015/04/02/continuous&#45;integration&#45;with&#45;travis&#45;ci.html -->
 <g id="node32" class="node">
 <title>https://www.ostberg.dev/projects/2015/04/02/continuous&#45;integration&#45;with&#45;travis&#45;ci.html</title>
-<g id="a_node32"><a xlink:href="https://www.ostberg.dev/projects/2015/04/02/continuous-integration-with-travis-ci.html" xlink:title="/projects/2015/04/02/continuous&#45;integration&#45;with&#45;travis&#45;ci.html">
+<g id="a_node32"><a xlink:href="https://www.ostberg.dev/projects/2015/04/02/continuous-integration-with-travis-ci.html" xlink:title="Continuous integration with Travis CI (/projects/2015/04/02/continuous&#45;integration&#45;with&#45;travis&#45;ci.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-438C754.67,-438 323.33,-438 323.33,-438 319.67,-438 316,-434.33 316,-430.67 316,-430.67 316,-423.33 316,-423.33 316,-419.67 319.67,-416 323.33,-416 323.33,-416 754.67,-416 754.67,-416 758.33,-416 762,-419.67 762,-423.33 762,-423.33 762,-430.67 762,-430.67 762,-434.33 758.33,-438 754.67,-438"/>
 <text text-anchor="start" x="325" y="-423.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Continuous integration with Travis CI</text>
 </a>
@@ -380,7 +380,7 @@
 <!-- https://www.ostberg.dev/projects/2015/02/22/snowball&#45;stemming&#45;in&#45;php.html -->
 <g id="node33" class="node">
 <title>https://www.ostberg.dev/projects/2015/02/22/snowball&#45;stemming&#45;in&#45;php.html</title>
-<g id="a_node33"><a xlink:href="https://www.ostberg.dev/projects/2015/02/22/snowball-stemming-in-php.html" xlink:title="/projects/2015/02/22/snowball&#45;stemming&#45;in&#45;php.html">
+<g id="a_node33"><a xlink:href="https://www.ostberg.dev/projects/2015/02/22/snowball-stemming-in-php.html" xlink:title="Snowball stemming in PHP (/projects/2015/02/22/snowball&#45;stemming&#45;in&#45;php.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-412C754.67,-412 323.33,-412 323.33,-412 319.67,-412 316,-408.33 316,-404.67 316,-404.67 316,-397.33 316,-397.33 316,-393.67 319.67,-390 323.33,-390 323.33,-390 754.67,-390 754.67,-390 758.33,-390 762,-393.67 762,-397.33 762,-397.33 762,-404.67 762,-404.67 762,-408.33 758.33,-412 754.67,-412"/>
 <text text-anchor="start" x="325" y="-397.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Snowball stemming in PHP</text>
 </a>
@@ -395,7 +395,7 @@
 <!-- https://www.ostberg.dev/projects/2015/02/17/oauth&#45;authentication&#45;in&#45;php.html -->
 <g id="node34" class="node">
 <title>https://www.ostberg.dev/projects/2015/02/17/oauth&#45;authentication&#45;in&#45;php.html</title>
-<g id="a_node34"><a xlink:href="https://www.ostberg.dev/projects/2015/02/17/oauth-authentication-in-php.html" xlink:title="/projects/2015/02/17/oauth&#45;authentication&#45;in&#45;php.html">
+<g id="a_node34"><a xlink:href="https://www.ostberg.dev/projects/2015/02/17/oauth-authentication-in-php.html" xlink:title="OAuth authentication in PHP (/projects/2015/02/17/oauth&#45;authentication&#45;in&#45;php.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-386C754.67,-386 323.33,-386 323.33,-386 319.67,-386 316,-382.33 316,-378.67 316,-378.67 316,-371.33 316,-371.33 316,-367.67 319.67,-364 323.33,-364 323.33,-364 754.67,-364 754.67,-364 758.33,-364 762,-367.67 762,-371.33 762,-371.33 762,-378.67 762,-378.67 762,-382.33 758.33,-386 754.67,-386"/>
 <text text-anchor="start" x="325" y="-371.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">OAuth authentication in PHP</text>
 </a>
@@ -410,7 +410,7 @@
 <!-- https://www.ostberg.dev/projects/2015/01/31/build&#45;your&#45;own&#45;search&#45;engine&#45;101.html -->
 <g id="node35" class="node">
 <title>https://www.ostberg.dev/projects/2015/01/31/build&#45;your&#45;own&#45;search&#45;engine&#45;101.html</title>
-<g id="a_node35"><a xlink:href="https://www.ostberg.dev/projects/2015/01/31/build-your-own-search-engine-101.html" xlink:title="/projects/2015/01/31/build&#45;your&#45;own&#45;search&#45;engine&#45;101.html">
+<g id="a_node35"><a xlink:href="https://www.ostberg.dev/projects/2015/01/31/build-your-own-search-engine-101.html" xlink:title="Build your own Search Engine 101 (/projects/2015/01/31/build&#45;your&#45;own&#45;search&#45;engine&#45;101.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-360C754.67,-360 323.33,-360 323.33,-360 319.67,-360 316,-356.33 316,-352.67 316,-352.67 316,-345.33 316,-345.33 316,-341.67 319.67,-338 323.33,-338 323.33,-338 754.67,-338 754.67,-338 758.33,-338 762,-341.67 762,-345.33 762,-345.33 762,-352.67 762,-352.67 762,-356.33 758.33,-360 754.67,-360"/>
 <text text-anchor="start" x="325" y="-345.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Build your own Search Engine 101</text>
 </a>
@@ -425,7 +425,7 @@
 <!-- https://www.ostberg.dev/work/2025/10/12/mongodb&#45;community&#45;vector&#45;search.html -->
 <g id="node15" class="node">
 <title>https://www.ostberg.dev/work/2025/10/12/mongodb&#45;community&#45;vector&#45;search.html</title>
-<g id="a_node15"><a xlink:href="https://www.ostberg.dev/work/2025/10/12/mongodb-community-vector-search.html" xlink:title="/work/2025/10/12/mongodb&#45;community&#45;vector&#45;search.html">
+<g id="a_node15"><a xlink:href="https://www.ostberg.dev/work/2025/10/12/mongodb-community-vector-search.html" xlink:title="MongoDB Community Edition: Vector Search for Everyone (/work/2025/10/12/mongodb&#45;community&#45;vector&#45;search.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-334C754.67,-334 323.33,-334 323.33,-334 319.67,-334 316,-330.33 316,-326.67 316,-326.67 316,-319.33 316,-319.33 316,-315.67 319.67,-312 323.33,-312 323.33,-312 754.67,-312 754.67,-312 758.33,-312 762,-315.67 762,-319.33 762,-319.33 762,-326.67 762,-326.67 762,-330.33 758.33,-334 754.67,-334"/>
 <text text-anchor="start" x="325" y="-319.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">MongoDB Community Edition: Vector Search for Everyone</text>
 </a>
@@ -440,7 +440,7 @@
 <!-- https://www.ostberg.dev/work/2025/10/02/snowflake&#45;world&#45;toure&#45;nyc.html -->
 <g id="node16" class="node">
 <title>https://www.ostberg.dev/work/2025/10/02/snowflake&#45;world&#45;toure&#45;nyc.html</title>
-<g id="a_node16"><a xlink:href="https://www.ostberg.dev/work/2025/10/02/snowflake-world-toure-nyc.html" xlink:title="/work/2025/10/02/snowflake&#45;world&#45;toure&#45;nyc.html">
+<g id="a_node16"><a xlink:href="https://www.ostberg.dev/work/2025/10/02/snowflake-world-toure-nyc.html" xlink:title="Snowflake World Tour NYC: Beyond the Warehouse and into AI (/work/2025/10/02/snowflake&#45;world&#45;toure&#45;nyc.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-308C754.67,-308 323.33,-308 323.33,-308 319.67,-308 316,-304.33 316,-300.67 316,-300.67 316,-293.33 316,-293.33 316,-289.67 319.67,-286 323.33,-286 323.33,-286 754.67,-286 754.67,-286 758.33,-286 762,-289.67 762,-293.33 762,-293.33 762,-300.67 762,-300.67 762,-304.33 758.33,-308 754.67,-308"/>
 <text text-anchor="start" x="325" y="-293.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Snowflake World Tour NYC: Beyond the Warehouse and into AI</text>
 </a>
@@ -455,7 +455,7 @@
 <!-- https://www.ostberg.dev/work/2025/09/17/mongodb&#45;local&#45;nyc.html -->
 <g id="node17" class="node">
 <title>https://www.ostberg.dev/work/2025/09/17/mongodb&#45;local&#45;nyc.html</title>
-<g id="a_node17"><a xlink:href="https://www.ostberg.dev/work/2025/09/17/mongodb-local-nyc.html" xlink:title="/work/2025/09/17/mongodb&#45;local&#45;nyc.html">
+<g id="a_node17"><a xlink:href="https://www.ostberg.dev/work/2025/09/17/mongodb-local-nyc.html" xlink:title="MongoDB.local NYC: Embracing the AI Era with New Tools (/work/2025/09/17/mongodb&#45;local&#45;nyc.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-282C754.67,-282 323.33,-282 323.33,-282 319.67,-282 316,-278.33 316,-274.67 316,-274.67 316,-267.33 316,-267.33 316,-263.67 319.67,-260 323.33,-260 323.33,-260 754.67,-260 754.67,-260 758.33,-260 762,-263.67 762,-267.33 762,-267.33 762,-274.67 762,-274.67 762,-278.33 758.33,-282 754.67,-282"/>
 <text text-anchor="start" x="325" y="-267.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">MongoDB.local NYC: Embracing the AI Era with New Tools</text>
 </a>
@@ -470,7 +470,7 @@
 <!-- https://www.ostberg.dev/work/2015/03/29/migrating&#45;a&#45;live&#45;site&#45;to&#45;amazon&#45;aws.html -->
 <g id="node19" class="node">
 <title>https://www.ostberg.dev/work/2015/03/29/migrating&#45;a&#45;live&#45;site&#45;to&#45;amazon&#45;aws.html</title>
-<g id="a_node19"><a xlink:href="https://www.ostberg.dev/work/2015/03/29/migrating-a-live-site-to-amazon-aws.html" xlink:title="/work/2015/03/29/migrating&#45;a&#45;live&#45;site&#45;to&#45;amazon&#45;aws.html">
+<g id="a_node19"><a xlink:href="https://www.ostberg.dev/work/2015/03/29/migrating-a-live-site-to-amazon-aws.html" xlink:title="Migrating a live site to Amazon AWS (/work/2015/03/29/migrating&#45;a&#45;live&#45;site&#45;to&#45;amazon&#45;aws.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-256C754.67,-256 323.33,-256 323.33,-256 319.67,-256 316,-252.33 316,-248.67 316,-248.67 316,-241.33 316,-241.33 316,-237.67 319.67,-234 323.33,-234 323.33,-234 754.67,-234 754.67,-234 758.33,-234 762,-237.67 762,-241.33 762,-241.33 762,-248.67 762,-248.67 762,-252.33 758.33,-256 754.67,-256"/>
 <text text-anchor="start" x="325" y="-241.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Migrating a live site to Amazon AWS</text>
 </a>
@@ -485,7 +485,7 @@
 <!-- https://www.ostberg.dev/work/2015/03/04/introducing&#45;overview.html -->
 <g id="node20" class="node">
 <title>https://www.ostberg.dev/work/2015/03/04/introducing&#45;overview.html</title>
-<g id="a_node20"><a xlink:href="https://www.ostberg.dev/work/2015/03/04/introducing-overview.html" xlink:title="/work/2015/03/04/introducing&#45;overview.html">
+<g id="a_node20"><a xlink:href="https://www.ostberg.dev/work/2015/03/04/introducing-overview.html" xlink:title="Introducing OverView for Basecamp (/work/2015/03/04/introducing&#45;overview.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-230C754.67,-230 323.33,-230 323.33,-230 319.67,-230 316,-226.33 316,-222.67 316,-222.67 316,-215.33 316,-215.33 316,-211.67 319.67,-208 323.33,-208 323.33,-208 754.67,-208 754.67,-208 758.33,-208 762,-211.67 762,-215.33 762,-215.33 762,-222.67 762,-222.67 762,-226.33 758.33,-230 754.67,-230"/>
 <text text-anchor="start" x="325" y="-215.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Introducing OverView for Basecamp</text>
 </a>
@@ -500,7 +500,7 @@
 <!-- https://www.ostberg.dev/work/2014/12/06/1000&#45;tweets&#45;per&#45;week.html -->
 <g id="node36" class="node">
 <title>https://www.ostberg.dev/work/2014/12/06/1000&#45;tweets&#45;per&#45;week.html</title>
-<g id="a_node36"><a xlink:href="https://www.ostberg.dev/work/2014/12/06/1000-tweets-per-week.html" xlink:title="/work/2014/12/06/1000&#45;tweets&#45;per&#45;week.html">
+<g id="a_node36"><a xlink:href="https://www.ostberg.dev/work/2014/12/06/1000-tweets-per-week.html" xlink:title="1000 Tweets per Week (/work/2014/12/06/1000&#45;tweets&#45;per&#45;week.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-204C754.67,-204 323.33,-204 323.33,-204 319.67,-204 316,-200.33 316,-196.67 316,-196.67 316,-189.33 316,-189.33 316,-185.67 319.67,-182 323.33,-182 323.33,-182 754.67,-182 754.67,-182 758.33,-182 762,-185.67 762,-189.33 762,-189.33 762,-196.67 762,-196.67 762,-200.33 758.33,-204 754.67,-204"/>
 <text text-anchor="start" x="325" y="-189.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">1000 Tweets per Week</text>
 </a>
@@ -515,7 +515,7 @@
 <!-- https://www.ostberg.dev/work/2014/12/05/phpworls.html -->
 <g id="node37" class="node">
 <title>https://www.ostberg.dev/work/2014/12/05/phpworls.html</title>
-<g id="a_node37"><a xlink:href="https://www.ostberg.dev/work/2014/12/05/phpworls.html" xlink:title="/work/2014/12/05/phpworls.html">
+<g id="a_node37"><a xlink:href="https://www.ostberg.dev/work/2014/12/05/phpworls.html" xlink:title="PHP[World] (/work/2014/12/05/phpworls.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-178C754.67,-178 323.33,-178 323.33,-178 319.67,-178 316,-174.33 316,-170.67 316,-170.67 316,-163.33 316,-163.33 316,-159.67 319.67,-156 323.33,-156 323.33,-156 754.67,-156 754.67,-156 758.33,-156 762,-159.67 762,-163.33 762,-163.33 762,-170.67 762,-170.67 762,-174.33 758.33,-178 754.67,-178"/>
 <text text-anchor="start" x="325" y="-163.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">PHP[World]</text>
 </a>
@@ -530,7 +530,7 @@
 <!-- https://www.ostberg.dev/work/2014/12/05/hello&#45;world.html -->
 <g id="node38" class="node">
 <title>https://www.ostberg.dev/work/2014/12/05/hello&#45;world.html</title>
-<g id="a_node38"><a xlink:href="https://www.ostberg.dev/work/2014/12/05/hello-world.html" xlink:title="/work/2014/12/05/hello&#45;world.html">
+<g id="a_node38"><a xlink:href="https://www.ostberg.dev/work/2014/12/05/hello-world.html" xlink:title="Hello World! (/work/2014/12/05/hello&#45;world.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-152C754.67,-152 323.33,-152 323.33,-152 319.67,-152 316,-148.33 316,-144.67 316,-144.67 316,-137.33 316,-137.33 316,-133.67 319.67,-130 323.33,-130 323.33,-130 754.67,-130 754.67,-130 758.33,-130 762,-133.67 762,-137.33 762,-137.33 762,-144.67 762,-144.67 762,-148.33 758.33,-152 754.67,-152"/>
 <text text-anchor="start" x="325" y="-137.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Hello World!</text>
 </a>
@@ -545,7 +545,7 @@
 <!-- https://www.ostberg.dev/travel/2026/12/24/new&#45;paltz&#45;way.html -->
 <g id="node11" class="node">
 <title>https://www.ostberg.dev/travel/2026/12/24/new&#45;paltz&#45;way.html</title>
-<g id="a_node11"><a xlink:href="https://www.ostberg.dev/travel/2026/12/24/new-paltz-way.html" xlink:title="/travel/2026/12/24/new&#45;paltz&#45;way.html">
+<g id="a_node11"><a xlink:href="https://www.ostberg.dev/travel/2026/12/24/new-paltz-way.html" xlink:title="New Paltz Way: Three Quiet Nights by the Wallkill River (/travel/2026/12/24/new&#45;paltz&#45;way.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-126C754.67,-126 323.33,-126 323.33,-126 319.67,-126 316,-122.33 316,-118.67 316,-118.67 316,-111.33 316,-111.33 316,-107.67 319.67,-104 323.33,-104 323.33,-104 754.67,-104 754.67,-104 758.33,-104 762,-107.67 762,-111.33 762,-111.33 762,-118.67 762,-118.67 762,-122.33 758.33,-126 754.67,-126"/>
 <text text-anchor="start" x="325" y="-111.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">New Paltz Way: Three Quiet Nights by the Wallkill River</text>
 </a>
@@ -560,7 +560,7 @@
 <!-- https://www.ostberg.dev/travel/2026/04/04/piaule&#45;catskill.html -->
 <g id="node13" class="node">
 <title>https://www.ostberg.dev/travel/2026/04/04/piaule&#45;catskill.html</title>
-<g id="a_node13"><a xlink:href="https://www.ostberg.dev/travel/2026/04/04/piaule-catskill.html" xlink:title="/travel/2026/04/04/piaule&#45;catskill.html">
+<g id="a_node13"><a xlink:href="https://www.ostberg.dev/travel/2026/04/04/piaule-catskill.html" xlink:title="Piaule Catskill: A Midweek Escape to the Mountains (/travel/2026/04/04/piaule&#45;catskill.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-100C754.67,-100 323.33,-100 323.33,-100 319.67,-100 316,-96.33 316,-92.67 316,-92.67 316,-85.33 316,-85.33 316,-81.67 319.67,-78 323.33,-78 323.33,-78 754.67,-78 754.67,-78 758.33,-78 762,-81.67 762,-85.33 762,-85.33 762,-92.67 762,-92.67 762,-96.33 758.33,-100 754.67,-100"/>
 <text text-anchor="start" x="325" y="-85.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Piaule Catskill: A Midweek Escape to the Mountains</text>
 </a>
@@ -575,7 +575,7 @@
 <!-- https://www.ostberg.dev/travel/2025/04/05/escape&#45;the&#45;city&#45;buzz.html -->
 <g id="node39" class="node">
 <title>https://www.ostberg.dev/travel/2025/04/05/escape&#45;the&#45;city&#45;buzz.html</title>
-<g id="a_node39"><a xlink:href="https://www.ostberg.dev/travel/2025/04/05/escape-the-city-buzz.html" xlink:title="/travel/2025/04/05/escape&#45;the&#45;city&#45;buzz.html">
+<g id="a_node39"><a xlink:href="https://www.ostberg.dev/travel/2025/04/05/escape-the-city-buzz.html" xlink:title="Escape the City Buzz: A Cozy Catskills Getaway (/travel/2025/04/05/escape&#45;the&#45;city&#45;buzz.html)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-74C754.67,-74 323.33,-74 323.33,-74 319.67,-74 316,-70.33 316,-66.67 316,-66.67 316,-59.33 316,-59.33 316,-55.67 319.67,-52 323.33,-52 323.33,-52 754.67,-52 754.67,-52 758.33,-52 762,-55.67 762,-59.33 762,-59.33 762,-66.67 762,-66.67 762,-70.33 758.33,-74 754.67,-74"/>
 <text text-anchor="start" x="325" y="-59.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Escape the City Buzz: A Cozy Catskills Getaway</text>
 </a>
@@ -590,7 +590,7 @@
 <!-- https://www.ostberg.dev/photos/2025/ -->
 <g id="node40" class="node">
 <title>https://www.ostberg.dev/photos/2025/</title>
-<g id="a_node40"><a xlink:href="https://www.ostberg.dev/photos/2025/" xlink:title="/photos/2025/">
+<g id="a_node40"><a xlink:href="https://www.ostberg.dev/photos/2025/" xlink:title="Photos from 2025 (/photos/2025/)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-48C754.67,-48 323.33,-48 323.33,-48 319.67,-48 316,-44.33 316,-40.67 316,-40.67 316,-33.33 316,-33.33 316,-29.67 319.67,-26 323.33,-26 323.33,-26 754.67,-26 754.67,-26 758.33,-26 762,-29.67 762,-33.33 762,-33.33 762,-40.67 762,-40.67 762,-44.33 758.33,-48 754.67,-48"/>
 <text text-anchor="start" x="325" y="-33.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Photos from 2025</text>
 </a>
@@ -605,7 +605,7 @@
 <!-- https://www.ostberg.dev/photos/2014/ -->
 <g id="node41" class="node">
 <title>https://www.ostberg.dev/photos/2014/</title>
-<g id="a_node41"><a xlink:href="https://www.ostberg.dev/photos/2014/" xlink:title="/photos/2014/">
+<g id="a_node41"><a xlink:href="https://www.ostberg.dev/photos/2014/" xlink:title="Photos from 2014 (/photos/2014/)">
 <path fill="#1f3b57" stroke="#5f94c0" d="M754.67,-22C754.67,-22 323.33,-22 323.33,-22 319.67,-22 316,-18.33 316,-14.67 316,-14.67 316,-7.33 316,-7.33 316,-3.67 319.67,0 323.33,0 323.33,0 754.67,0 754.67,0 758.33,0 762,-3.67 762,-7.33 762,-7.33 762,-14.67 762,-14.67 762,-18.33 758.33,-22 754.67,-22"/>
 <text text-anchor="start" x="325" y="-7.5" font-family="Helvetica,Arial,sans-serif" font-size="15.00" fill="white">Photos from 2014</text>
 </a>

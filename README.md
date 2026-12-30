@@ -24,11 +24,19 @@ $ node sitemap.js https://www.ostberg.dev/ > map.dot
 
 The map shows one line to each page. The line comes from the page above it in the address, for example `/blog/` for `/blog/my-post.html`, if that page links to it. If not, the line comes from the first page that links to it.
 
+The map contains the pages in the folder of the start address. If a page redirects, the map shows the final page. Pages that differ only in the query, for example `/list?sort=name` and `/list?sort=date`, are one page. Otherwise, sort and filter links would make many boxes.
+
 Options:
 
 - `--max-depth <n>` follows links up to `n` steps from the start page. The default is 10.
 - `--exclude <pattern>` skips the pages with a path that matches a regular expression.
 - `--all-links` draws each link between the pages. This is only readable for a small site.
+
+Run the tests on small local sites with:
+
+```
+$ npm test
+```
 
 If you want to generate a site map graph from the dot-file output you need to have Graphviz installed
 
