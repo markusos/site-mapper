@@ -10,7 +10,7 @@ Clone this Git repository:
 $ git clone git@github.com:markusos/site-mapper.git
 ```
 
-Install dependencies:
+Install dependencies. You need Node.js 22.12 or newer. On Linux, you also need `unzip`, or the install does not add the browser and shows no error:
 
 ```
 $ npm install
