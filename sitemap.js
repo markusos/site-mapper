@@ -2,180 +2,188 @@
  * Site Map Crawler
  *
  * Markus Östberg
- * 2025-01-19
+ *
+ * Crawl a site and print its pages and links as a graph in the DOT format of Graphviz.
+ * The graph goes to the standard output, and the progress goes to the standard error.
  */
 
-const puppeteer = require('puppeteer');
+const { parseArgs } = require('node:util');
 
-let site = '';
-let pages = {};
-let visited = {};
-let pageCounter = 0;
-let debug = true
+const USAGE = `Usage: node sitemap.js <url> [options] > map.dot
 
-// Set max dept of recursive pages to scrape
-let maxDepth = 4
+  --max-depth <n>      Follow links up to <n> steps from the start page (default: 10)
+  --exclude <pattern>  Skip pages with a path that matches this regular expression
+  --all-links          Draw each link, not only the shortest way to each page`;
 
-async function scrapePage(page, browser, depth) {
-    if (depth >= maxDepth) {
-        console.error("Reached maxDept on page: " + page);
-        return null;
-    }
+// A link to one of these files is not a link to a page.
+const FILE = /\.(?!html?$|php$)[a-z0-9]{2,5}$/i;
 
-    if (debug) {
-        try {
-            const url = new URL(page);
-            console.error("Scraping page:");
-            console.error(url.protocol); // "https:"
-            console.error(url.hostname); // "www.example.com"
-            console.error(url.pathname); // "/path/to/page"
-            console.error(url.search); // "?query=string"
-            console.error(url.hash); // "#hash"
-        } catch (error) {
-            console.error("Failed to parse page url: " + page);
-        }
-    }
+// The usual width of a character in the map, in inches.
+const CHARACTER_WIDTH = 0.105;
 
-    const pageInstance = await browser.newPage();
+// This runs in the browser. "href" is the full address, also for a relative link.
+function getPage() {
+    const links = [...document.querySelectorAll('a[href]:not([rel~="nofollow"])')];
+    return { title: document.title, links: links.map((link) => link.href) };
+}
 
+// Give one address to each page, without the part after "#" or "?". Return null for a link to skip.
+function normalize(address, start, exclude) {
+    let url;
     try {
-        await pageInstance.goto(page);
-    } catch (error) {
-        console.error("Failed to load page:" + page);
-        await pageInstance.close();
+        url = new URL(address);
+    } catch {
         return null;
     }
-        
-    pageCounter++;
-
-    // Get link list
-    let links = await pageInstance.evaluate(getLinks);
-
-    links = links.map(normalizeRelativeLink);
-    links = links.filter(filterNonUniqueLink);
-    links = links.filter(filterExternal);
-    
-    let title = await pageInstance.title();
-
-    pages[page] = { url: page, title: title, links: links };
-
-    links.filter(filterScrapedPages).forEach(function(link) {
-        pages[link] = { url: link, title: '', links: [] };
-    });
-
-    links = links.filter(filterVisitedLinks);
-
-    // Push unexplored pages to queue
-    for (const link of links) {
-        // Save page as queued
-        visited[link] = true;
-
-        // Scrape the page
-        await scrapePage(link, browser, depth + 1, maxDepth);
-    }
-
-    await pageInstance.close();
+    if (url.origin !== start.origin || !url.pathname.startsWith(start.pathname)) return null;
+    if (FILE.test(url.pathname) || (exclude && exclude.test(url.pathname))) return null;
+    return url.origin + url.pathname.replace(/\/index\.html$/, '/');
 }
 
-// Get all links not marked with nofollow
-function getLinks() {
-    const links = document.querySelectorAll('a:not([rel="nofollow"])');
-    return Array.prototype.map.call(links, function(e) {
-        return e.getAttribute('href');
-    });
-}
+/**
+ * Visit the pages level by level. The first link to a page is then on a shortest way from the start page.
+ * Each page has: url, title, links, and parent (the page with the first link to it).
+ */
+async function crawl(browser, start, { maxDepth, exclude }) {
+    const pages = new Map([[start.href, { url: start.href, parent: null, depth: 0, title: '', links: [] }]]);
+    const tab = await browser.newPage();
 
-// Filter out non unique links
-function filterNonUniqueLink(link, index, self) {
-    return self.indexOf(link) === index;
-}
-
-function filterVisitedLinks(link) {
-    return typeof visited[link] === "undefined";
-}
-
-function filterScrapedPages(link) {
-    return typeof pages[link] === "undefined";
-}
-
-function filterExternal(link) {
-    return link.startsWith(site);
-}
-
-function normalizeRelativeLink(link) {
-    if (link.startsWith('/')) {
-        link = site + link.substring(1);
-    }
-    return link;
-}
-
-// Polyfill functions
-if (!String.prototype.startsWith) {
-    String.prototype.startsWith = function(searchString, position) {
-        position = position || 0;
-        return this.indexOf(searchString, position) === position;
-    };
-}
-
-if (!String.prototype.endsWith) {
-    String.prototype.endsWith = function(searchString, position) {
-        const subjectString = this.toString();
-        if (typeof position !== 'number' || !isFinite(position) || Math.floor(position) !== position || position > subjectString.length) {
-            position = subjectString.length;
+    // A Map also returns the entries that the loop adds.
+    for (const page of pages.values()) {
+        console.error(`${'  '.repeat(page.depth)}${page.url}`);
+        let result;
+        try {
+            const response = await tab.goto(page.url);
+            if (!response.ok()) throw new Error(`Status ${response.status()}`);
+            result = await tab.evaluate(getPage);
+        } catch (error) {
+            console.error(`Failed to load ${page.url}: ${error.message}`);
+            page.failed = true;
+            continue;
         }
-        position -= searchString.length;
-        const lastIndex = subjectString.indexOf(searchString, position);
-        return lastIndex !== -1 && lastIndex === position;
-    };
+
+        page.title = result.title;
+        const links = result.links.map((link) => normalize(link, start, exclude));
+        page.links = [...new Set(links)].filter((link) => link && link !== page.url);
+        if (page.depth >= maxDepth) continue;
+        for (const url of page.links) {
+            if (!pages.has(url)) pages.set(url, { url, parent: page.url, depth: page.depth + 1, title: '', links: [] });
+        }
+    }
+    return [...pages.values()].filter((page) => !page.failed);
 }
 
-// Main Crawler script
-(async () => {
-    const browser = await puppeteer.launch();
+/**
+ * Find the page above each page in the map. This is the page with the longest path that contains
+ * the path of the page, for example "/blog/" for "/blog/my-post.html", if it links to the page.
+ * If there is no such page, it is the first page with a link to it.
+ */
+function findParents(pages) {
+    const parents = new Map();
+    for (const page of pages) {
+        if (!page.parent) continue;
+        const [above] = pages
+            .filter(({ url, links }) => url.endsWith('/') && page.url.startsWith(url) && links.includes(page.url))
+            .filter(({ parent }) => parent)
+            .sort((a, b) => b.url.length - a.url.length);
+        parents.set(page.url, above ? above.url : page.parent);
+    }
+    return parents;
+}
 
-    if (process.argv.length > 2) {
-        site = process.argv[2];
-    } else {
-        console.log("You need to provide a site url to crawl. E.g: https://ostberg.dev/");
-        await browser.close();
-        process.exit();
+/**
+ * Remove the name of the site from the titles, for example " | My site".
+ * An ending is the name of the site if more than half of the pages have it.
+ */
+function shortenTitles(pages) {
+    const ending = (title) => (title.match(/\s+[|–—·-]\s+[^|–—·]+$/) || [''])[0];
+    const counts = new Map();
+    for (const { title } of pages) counts.set(ending(title), (counts.get(ending(title)) || 0) + 1);
+    return pages.map((page) => {
+        const name = ending(page.title);
+        const isSiteName = name && counts.get(name) > pages.length / 2;
+        return { ...page, title: isSiteName ? page.title.slice(0, -name.length) : page.title };
+    });
+}
+
+const quote = (text) => `"${text.replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
+
+// The background is transparent, all text is on a filled shape, and the lines have a middle tone.
+// The map then works on a light and on a dark page.
+function toDot(pages, allLinks) {
+    const parents = findParents(pages);
+    const hasChildren = new Set(parents.values());
+    const urls = new Set(pages.map(({ url }) => url));
+    const lines = [
+        'digraph sitemap {',
+        '  layout=dot; rankdir=LR; ordering=out; bgcolor=transparent;',
+        '  nodesep=0.06; ranksep=0.8; pad=0.03;',
+        '  node [shape=box, style="filled,rounded", height=0.3, margin="0.12,0.03", color="#5f94c0",',
+        '        fillcolor="#1f3b57", fontcolor=white, fontname="Helvetica,Arial,sans-serif", fontsize=15];',
+        '  edge [color="#5f94c0", penwidth=1.3, arrowsize=0.6, tailport=e, headport=w];',
+    ];
+
+    // All boxes in a column have the same width, so the lines to them are regular.
+    // Graphviz makes a box wider if its text needs more space than this estimate.
+    const column = (url) => (parents.has(url) ? column(parents.get(url)) + 1 : 0);
+    const widths = [];
+    for (const { url, title } of pages) {
+        const width = (title || url).length * CHARACTER_WIDTH;
+        widths[column(url)] = Math.max(widths[column(url)] || 0, width);
     }
 
-    console.log("digraph sitemap {");
-    console.log("   overlap=false;");
-    console.log("   bgcolor=transparent;");
-    console.log("   splines=true;");
-    console.log("   rankdir=TB;");
-    console.log("   node [shape=Mrecord, fontname=\"Arial\", fontsize=18, style=filled, fillcolor=deepskyblue];");
-
-    // Save home page as queued
-    visited[site] = true;
-    // Set starting dept for scraping site
-    depth = 0
-
-    // Start scraping the site
-    await scrapePage(site, browser, depth);
-
-    // Create dot file nodes and edges
-    Object.keys(pages).forEach(function(key) {
-        const nodeName = key.replace(/\W/g, '');
-        if (nodeName) {
-            console.log("   " + nodeName + ' [label = "' + pages[key].title.replace(/"/g, '\\"') + '\\n' + pages[key].url.replace(site, '/') + '"];');
-        }
-    });
-
-    Object.keys(pages).forEach(function(key) {
-        pages[key].links.forEach(function(link) {
-            const fromNodeName = key.replace(/\W/g, '');
-            const toNodeName = link.replace(/\W/g, '');
-
-            if (fromNodeName && toNodeName) {
-                console.log("   " + fromNodeName + ' -> ' + toNodeName);
+    for (const { url, title } of pages) {
+        const path = decodeURI(new URL(url).pathname);
+        const attributes = {
+            // "\l" aligns the text to the left.
+            label: quote(title || path).replace(/"$/, '\\l"'),
+            tooltip: quote(path),
+            URL: quote(url),
+            width: widths[column(url)].toFixed(2),
+        };
+        // A page with other pages below it has a lighter color.
+        if (hasChildren.has(url)) attributes.fillcolor = '"#1976ad"';
+        const list = Object.entries(attributes).map(([name, value]) => `${name}=${value}`);
+        lines.push(`  ${quote(url)} [${list.join(', ')}];`);
+    }
+    for (const [url, parent] of parents) {
+        if (urls.has(parent)) lines.push(`  ${quote(parent)} -> ${quote(url)};`);
+    }
+    if (allLinks) {
+        lines.push('  edge [constraint=false, penwidth=0.4, tailport=_, headport=_];');
+        for (const { url, links } of pages) {
+            for (const link of links) {
+                if (urls.has(link) && parents.get(link) !== url) lines.push(`  ${quote(url)} -> ${quote(link)};`);
             }
-        });
-    });
+        }
+    }
+    lines.push('}');
+    return lines.join('\n');
+}
 
-    console.log("}");
-    await browser.close();
-    process.exit();
-})();
+async function main() {
+    const { values, positionals } = parseArgs({
+        allowPositionals: true,
+        options: {
+            'max-depth': { type: 'string', default: '10' },
+            exclude: { type: 'string' },
+            'all-links': { type: 'boolean', default: false },
+        },
+    });
+    if (positionals.length !== 1) throw new Error(USAGE);
+
+    const start = new URL(positionals[0]);
+    const exclude = values.exclude && new RegExp(values.exclude);
+    const browser = await require('puppeteer').launch();
+    try {
+        const pages = await crawl(browser, start, { maxDepth: Number(values['max-depth']), exclude });
+        console.log(toDot(shortenTitles(pages),values['all-links']));
+    } finally {
+        await browser.close();
+    }
+}
+
+main().catch((error) => {
+    console.error(error.message);
+    process.exitCode = 1;
+});
